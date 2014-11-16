@@ -5,8 +5,12 @@
 
 Настройка
 ----------------
-* Подключаем файл **Neiron/Kernel/Neiron.php**
 
-.. code block:: php
-
+.. code-block:: php
+    
+  <?php
+  // Подключаем ядро
   require_once __DIR__ .'/Neiron/Kernel/Neiron.php';
+  $app = new \Neiron\Kernel\Neiron(array(
+    'dir.root.' => __DIR__ \\ Корневая директория скрипта. По-умолчанию директория в которой лежит фреймворк
+  ));
