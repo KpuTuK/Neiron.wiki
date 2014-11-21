@@ -23,5 +23,15 @@
      * Например:
      * '\Symfony\Components' => __DIR__ .'/OtherLibrary/Symfony/Components'
      */
-    'pathes' => array(),
+    'pathes' => array(...),
+    /**
+     * Массив роутов
+     * Например:
+     * array('name' => 'home', 'pattern' => '/', 'method' => 'GET'),
+     * Где 'name' имя роута, 'pattern' паттерн (PRCE выражения) обработки, 'method' метод запроса
+     */
+    'routes' => array(
+        array(...),
+        array(....)
+     ),
   ));
