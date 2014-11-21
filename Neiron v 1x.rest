@@ -12,8 +12,16 @@
   // Подключаем ядро
   require_once __DIR__ .'/Neiron/Kernel/Neiron.php';
   $app = new \Neiron\Kernel\Neiron(array(
-    \\ Корневая директория скрипта. По-умолчанию директория в которой лежит фреймворк
-    'dir.root.' => __DIR__ 
-    \\ 
-    'pathes' => array(); 
+    /**
+     * Корневая директория скрипта.
+     * По-умолчанию директория в которой лежит фреймворк
+     * Например: __DIR__ .'/'
+     */
+    'dir.root.' => '',
+    /**
+     * Массив пространств имен и путей к ним
+     * Например:
+     * '\Symfony\Components' => __DIR__ .'/OtherLibrary/Symfony/Components'
+     */
+    'pathes' => array(),
   ));
