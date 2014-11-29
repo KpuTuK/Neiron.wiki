@@ -35,7 +35,9 @@ $app['some.parametr'] = 'содержимое параметра';
 -------
 Роуты можно сохранять различными методами:
 ```php
-
+  $app = new \Neiron\Kernel\Neiron(array(
+'routes' => __DIR__.'/routes.php'
+));
   $app->get($name, $pattern, $handler);
   $app->['routing']->addRoute($name, $pattern, $handler, $method);
   $app->['routing']->addRoutes(__DIR__.'/routes.php');
