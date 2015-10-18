@@ -1,0 +1,48 @@
+# Класс-обработчик URI
+## Методы
+* [Uri::__construct($uri)](https://github.com/KpuTuK/Neiron/wiki/Uri#void-uri__construct-string-uri)
+* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri#string-urigetscheme)
+* [Uri::getAuthority()](https://github.com/KpuTuK/Neiron/wiki/Uri#string-urigetauthority)
+* Uri::getUserInfo()
+* Uri::getHost()
+* Uri::getPort()
+* Uri::getPath()
+* Uri::getQuery()
+* Uri::getFragment()
+* Uri::withScheme($scheme)
+* Uri::withUserInfo($user, $password = null)
+* Uri::withHost($host)
+* Uri::withPort($port)
+* Uri::withPath($path)
+* Uri::withQuery($query)
+* Uri::withFragment($fragment)
+* Uri::__toString()
+
+### _(void)_ Uri::__construct( _(string)_ $uri)
+Создает новый экземпляр класса с указанным uri 
+
+**Параметры:**
+* **$uri** Строка uri
+
+**Пример:**
+```php
+$uri = new Uri('https://username:password@hostname.com:80/path?arg=value#anchor');
+```
+
+### _(string)_ Uri::getScheme()
+Возвращает схему запроса
+
+**Пример:**
+```php
+$uri->getScheme();
+// Вернет: https://
+```
+
+### _(string)_ Uri::getAuthority()
+Формирует и возвращает данные авторизации
+
+**Пример:**
+```php
+$uri->getAuthority();
+// Вернет: username:password@hostname.com
+```
