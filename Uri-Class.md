@@ -1,8 +1,8 @@
 # Класс-обработчик URI
 ## Методы
-* [Uri::__construct($uri)](https://github.com/KpuTuK/Neiron/wiki/Uri#void-uri__construct-string-uri)
-* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri#string-urigetscheme)
-* [Uri::getAuthority()](https://github.com/KpuTuK/Neiron/wiki/Uri#string-urigetauthority)
+* [Uri::__construct($uri)](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#void-uri__construct-string-uri)
+* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetscheme)
+* [Uri::getAuthority()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetauthority)
 * Uri::getUserInfo()
 * Uri::getHost()
 * Uri::getPort()
