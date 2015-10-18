@@ -1,6 +1,6 @@
 # Класс-обработчик URI
 ## Методы
-* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/_new#urigetscheme)
+* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri/#urigetscheme)
 * Uri::getAuthority()
 * Uri::getUserInfo()
 * Uri::getHost()
