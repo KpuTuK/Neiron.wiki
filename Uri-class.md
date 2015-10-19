@@ -1,9 +1,9 @@
 # Класс-обработчик URI
 ## Методы
-* [Uri::__construct($uri)](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#void-uri__construct-string-uri)
-* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetscheme)
-* [Uri::getAuthority()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetauthority)
-* Uri::getUserInfo()
+* [Uri::__construct($uri)](https://github.com/KpuTuK/Neiron/wiki/Uri-class#void-uri__construct-string-uri)
+* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetscheme)
+* [Uri::getAuthority()](https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetauthority)
+* [Uri::getUserInfo()] (https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetuserinfo)
 * Uri::getHost()
 * Uri::getPort()
 * Uri::getPath()
@@ -46,3 +46,11 @@ $uri->getScheme();
 $uri->getAuthority();
 // Вернет: username:password@hostname.com
 ```
+
+### _(string)_ Uri::getUserInfo()
+Возвращает пароль и логин авторизации
+
+**Пример:**
+```php
+$uri->getUserInfo();
+// Вернет: username:password
