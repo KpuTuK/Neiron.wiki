@@ -54,3 +54,40 @@ $uri->getAuthority();
 ```php
 $uri->getUserInfo();
 // Вернет: username:password
+```
+
+### _(string)_ Uri::getHost()
+Возвращает хост
+
+**Пример:**
+```php
+$uri->getHost();
+// Вернет: hostname.com
+```
+
+### _(string)_ Uri::getPort()
+Возвращает порт
+
+**Пример:**
+```php
+$uri->getPort();
+// Вернет: 80
+```
+
+### _(string)_ Uri::getQuery()
+Возвращает данные запроса (после "?")
+
+**Пример:**
+```php
+$uri->getQuery();
+// Вернет: arg=value
+```
+
+### _(string)_ Uri::getFragment()
+Возвращает фрагмент запроса (после "#")
+
+**Пример:**
+```php
+$uri->getFragment();
+// Вернет: anchor
+```
