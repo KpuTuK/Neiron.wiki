@@ -1,14 +1,14 @@
 # Класс-обработчик URI
 ## Методы
-* [Uri::__construct($uri)](https://github.com/KpuTuK/Neiron/wiki/Uri-class#void-uri__construct-string-uri)
-* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetscheme)
-* [Uri::getAuthority()](https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetauthority)
-* [Uri::getUserInfo()] (https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetuserinfo)
-* Uri::getHost()
-* Uri::getPort()
-* Uri::getPath()
-* Uri::getQuery()
-* Uri::getFragment()
+* [Uri::__construct($uri)](https://github.com/KpuTuK/Neiron/wiki/Uri-class#void-uri__construct-string-uri) - Создает новый экземпляр класса с указанным uri 
+* [Uri::getScheme()](https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetscheme) - Возвращает схему запроса
+* [Uri::getAuthority()](https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetauthority) - Формирует и возвращает данные авторизации
+* [Uri::getUserInfo()] (https://github.com/KpuTuK/Neiron/wiki/Uri-class#string-urigetuserinfo) - Возвращает пароль и логин авторизации
+* [Uri::getHost()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigethost) - Возвращает хост
+* [Uri::getPort()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetport) - Возвращает порт
+* [Uri::getPath()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetpath) - Возвращает путь
+* [Uri::getQuery()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetquery) - Возвращает данные запроса (после "?")
+* [Uri::getFragment()](https://github.com/KpuTuK/Neiron/wiki/Uri-Class#string-urigetfragment) - Возвращает фрагмент запроса (после "#")
 * Uri::withScheme($scheme)
 * Uri::withUserInfo($user, $password = null)
 * Uri::withHost($host)
@@ -90,4 +90,17 @@ $uri->getQuery();
 ```php
 $uri->getFragment();
 // Вернет: anchor
+```
+
+### _(object)_ Uri::withScheme( _(string)_ $scheme)
+Записывает схему
+
+**Параметры:**
+* **$scheme** 
+
+**Пример:**
+```php
+$uri->withScheme('http://');
+echo $uri->getSheme() . $uri->getHost();
+// Вернет: http://hostname.com
 ```
